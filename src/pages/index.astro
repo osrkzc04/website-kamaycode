@@ -1,11 +1,147 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
+import MainLayout from "../layouts/MainLayout.astro";
 
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import MainLaptop from "../assets/img/hero/man_laptop.png"
+import shape4 from  "../assets/img/hero/shape-2.png";
+import wwwShape from "../assets/img/hero/www.png";
+import htmlShape from "../assets/img/hero/html.png";
+import ideaShape from "../assets/img/hero/idea.png";
+import hand from "../assets/img/creative/creative-hand.png";
+import creativeCircle from "../assets/img/creative/creative-circle-img.png";
 ---
 
-<Layout>
-	<Welcome />
-</Layout>
+<MainLayout>
+        <!-- home-start -->
+        <div class="tp-hero-area tp-hero-space p-relative z-index-1 fix" id="home">
+            <div class="tp-hero-shape">
+                <div class="shape-circle-blue"></div>
+                <div class="tp-hero-light-shape-two">
+                    <img src={ideaShape.src} alt="idea" class="fadeInRight" data-wow-duration=".7s" data-wow-delay="1.5s">
+                </div>
+                <div class="tp-hero-light-shape-three z-index-1">
+                    <img src={htmlShape.src} alt="html">
+                </div>
+                <div class="tp-hero-light-shape-four z-index-1">
+                    <img src={wwwShape.src} alt="www">
+                </div>
+            </div>
+            <div class="tp-hero-wapper">
+                <div class="container">
+                    <div class="row align-items-center">
+                        <div class="col-xl-7 col-lg-7">
+                            <div class="tp-hero-content">
+                                <div class="tp-hero-text">
+                                    <h1 class="tp-hero-title wow tpfadeUp" data-wow-duration=".3s" data-wow-delay=".6s">
+                                        Desarrollo de Software y Servicios Tecnológicos</h1>
+                                    <p class="wow tpfadeUp" data-wow-duration=".5s" data-wow-delay=".8s"> Ofrecemos
+                                        soluciones informáticas de calidad en un mundo en el que todo gira alrededor del
+                                        software</p>
+                                    <div class="tp-hero-button mb-140 wow tpfadeUp" data-wow-duration=".7s"
+                                        data-wow-delay="1s">
+                                        <a class="tp-btn mr-30" href="#services">Nuestros servicios</a>
+                                        <a class="tp-btn-grey" href="#about">¿Porqué elegirnos?<i
+                                                class="far fa-arrow-right"></i></a>
+                                    </div>
+                                    <div class="tp-hero-social pb-30 wow tpfadeIn" data-wow-duration=".7s"
+                                        data-wow-delay="1.2s">
+                                        <div class="tp-hero-social bp-hero-social">
+                                            <a class="social-icon-1" aria-label="Facebook" href="https://www.facebook.com/KamayCodeEc">
+                                                <i class="fab fa-facebook-f social-icon-1"></i><span>Facebook</span>
+                                            </a>
+                                            <a class="social-icon-3" aria-label="Instragram" href="https://www.instagram.com/kamaycode"><i
+                                                    class="fab fa-instagram social-icon-3"></i><span>Instragram</span></a>
+                                            <a class="social-icon-2" aria-label="TikTok" href="https://www.tiktok.com/@kamaycodeec"><i
+                                                    class="fab fa-tiktok social-icon-2"></i><span>TikTok</span></a>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="col-xl-5 col-lg-5">
+                            <div class="tp-hero-big-img wow fadeInRight" data-wow-duration=".7s" data-wow-delay="1.2s">
+                                <img src={MainLaptop.src} alt="hero-home">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- home-end -->
+                 <!--creative-area-start -->
+        <div class="p-relative">
+            <div class="shape-two z-index-1">
+                <img src={shape4.src} alt="img-shape-2">
+            </div>
+            <div class="tp-creative-area p-relative black-bg pt-140 pb-135 fix">
+                <div class="circle-animation testimonial">
+                    <span class="tp-circle-1"></span>
+                    <span class="tp-circle-2"></span>
+                </div>
+                <div class="creative-shape-img">
+                    <img src={hand.src} alt="creative-hand">
+                </div>
+                <div class="creative-shape-img-2">
+                    <img src={creativeCircle.src} alt="creative-circle">
+                </div>
+                <div class="container creative-z-index ">
+                    <div class="row">
+                        <div class="col-lg-12">
+                            <div class="tp-creative-box text-center">
+                                <div class="tp-creative-content mb-110">
+                                    <h4 class="tp-creative-title">Hoy en día, aumentar la productividad, reducir costes,
+                                        mejorar la relación con tus clientes y todo lo que puedas llegar a imaginar… lo
+                                        puedes hacer desde una aplicación...</h4>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="creative-box pl-40 pr-40">
+                        <div class="row gx-5">
+                            <div class="col-lg-4 col-md-12 col-xs-12 mb-30">
+                                <div class="tp-creative-item wow tpfadeUp" data-wow-duration=".3s" data-wow-delay=".6s">
+                                    <div class="tp-creative-yellow d-flex align-items-center">
+                                        <div class="tp-creative-icon mr-35">
+                                            <i class="flaticon-satisfaction"></i>
+                                        </div>
+                                        <div class="counter-text">
+                                            <span>100%</span>
+                                            <p class="m-0">Satisfacción del Cliente</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-12 col-xs-12 mb-30">
+                                <div class="tp-creative-item tp-creative-blue wow tpfadeUp" data-wow-duration=".5s"
+                                    data-wow-delay=".8s">
+                                    <div class="tp-creative-yellow d-flex align-items-center">
+                                        <div class="tp-creative-icon mr-35">
+                                            <i class="flaticon-clipboard"></i>
+                                        </div>
+                                        <div class="counter-text">
+                                            <span>30+</span>
+                                            <p class="m-0">Poyectos Completados</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="col-lg-4 col-md-12 col-xs-12 mb-30">
+                                <div class="tp-creative-item tp-creative-pink wow tpfadeUp" data-wow-duration=".7s"
+                                    data-wow-delay="1s">
+                                    <div class="tp-creative-yellow d-flex align-items-center">
+                                        <div class="tp-creative-icon mr-35">
+                                            <i class="flaticon-setting"></i>
+                                        </div>
+                                        <div class="counter-text">
+                                            <span>12+</span>
+                                            <p class="m-0">Integraciones Realizadas</p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!--creative-area-end -->
+</MainLayout>

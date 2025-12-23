@@ -1,0 +1,93 @@
+---
+import kamayLogoColor from '../assets/img/logo/logo-color.png';
+import kamayLogoWhite from '../assets/img/logo/logo-white.png';
+---
+    <!-- tp-header-area-start -->
+    <header class="d-none d-lg-block">
+        <div id="header-sticky" class="tp-header-area header-transparent pl-165 pr-165 pt-35">
+            <div class="container-fluid">
+                <div class="row align-items-center">
+                    <div class="col-xl-3 col-lg-3">
+                        <div class="tp-logo">
+                            <a href="/"><img src={kamayLogoColor.src} alt="Logo Kamay Code"></a>
+                        </div>
+                    </div>
+                    <div class="col-xl-7 col-lg-7">
+                        <div class="tp-main-menu">
+                            <nav id="mobile-menu">
+                                <ul>
+                                    <li><a href="#home">Home</a></li>
+                                    <li><a href="#about">Sobre Nosotros</a></li>
+                                    <li><a href="#services">Servicios</a></li>
+                                    <li><a href="#projects">Proyectos</a></li>
+                                    <li><a href="#contact">Contáctanos</a></li>
+                                </ul>
+                            </nav>
+                        </div>
+                    </div>
+                    <div class="col-xl-2 col-lg-2">
+                        <div class="tp-menu-bar text-end">
+                            <button id="tp-menu-bar" aria-label="Ver"><i class="fal fa-bars"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- tp-header-area-end -->
+
+    <!-- mobile-menu-area -->
+    <div id="header-sticky-mobile" class="tp-md-menu header-transparent d-lg-none pt-40 pb-40">
+        <div class="container-fluid">
+            <div class="row align-items-center">
+                <div class="col-6">
+                    <div class="tp-logo">
+                        <a href="#" aria-label="Logo Inicio"><img src={kamayLogoColor.src} alt="Logo Kamay Code"></a>
+                    </div>
+                </div>
+                <div class="col-6">
+                    <div class="bar text-end">
+                        <button class="tp-menu-bar" aria-label="Ver" type="submit"><i class="fal fa-bars"></i></button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <!-- mobile-menu-area-end -->
+
+    <!-- tp-offcanvus-area-start -->
+    <div class="tp-offcanvas-area">
+        <div class="tpoffcanvas">
+            <div class="tpoffcanvas__logo">
+                <a href="index.html">
+                    <img src={kamayLogoWhite.src} alt="Logo Kamay Code Blanco">
+                </a>
+            </div>
+            <div class="tpoffcanvas__close-btn">
+                <a class="close-btn" href="#" onclick="return false;"><i class="fal fa-times-hexagon"></i></a>
+            </div>
+            <div class="tpoffcanvas__content d-none d-sm-block">
+                <p>Cada vez más empresas se digitalizan mejorando su productividad y simplificando sus procesos.¿Te vas
+                    a quedar atrás?</p>
+            </div>
+            <div class="mobile-menu">
+
+            </div>
+            <div class="tpoffcanvas__contact">
+                <span>Contáctanos</span>
+                <ul>
+                    <li><i class="fas fa-star"></i> <a href="https://goo.gl/maps/aPpYdANULhZzMK1E6"
+                            target="_blank">Quito, Ecuador</a></li>
+                    <li><i class="fas fa-star"></i> <a href="tel:593995511680">+593 99 551 1680</a></li>
+                    <li><i class="fas fa-star"></i> <a href="mailto:info@kamaycode.ec">info@kamaycode.ec</a></li>
+                </ul>
+            </div>
+            <div class="tpoffcanvas__input d-none d-sm-block">
+                <p>Suscribete</p>
+                <form class="p-relative" action="#">
+                    <input type="text" placeholder="Ingresa tu e-mail">
+                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                </form>
+            </div>
+        </div>
+    </div>
